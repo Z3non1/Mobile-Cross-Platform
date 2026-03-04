@@ -3,32 +3,34 @@ import { StyleSheet } from 'react-native';
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#ffffff',
     padding: 20,
+    backgroundColor: '#f5f6fa',
   },
-
-  title: {
-    fontSize: 22,
-    fontWeight: 'bold',
-    marginBottom: 20,
+  centered: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
   },
-
   card: {
-    backgroundColor: '#f5f5f5',
-    padding: 15,
-    borderRadius: 12,
+    borderRadius: 16,
+    elevation: 4,
+    marginBottom: 16,
+  },
+  profileCard: {
+    padding: 25,
+    borderRadius: 20,
+    elevation: 6,
+    alignItems: 'center',
+  },
+  avatar: {
+    width: 90,
+    height: 90,
+    borderRadius: 45,
     marginBottom: 15,
-    elevation: 3,
   },
-
-  cardTitle: {
-    fontSize: 18,
-    fontWeight: 'bold',
-  },
-
-  cardDesc: {
-    marginTop: 5,
-    color: 'gray',
+  button: {
+    marginTop: 20,
+    borderRadius: 30,
   },
 });
 
