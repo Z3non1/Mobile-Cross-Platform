@@ -23,7 +23,7 @@ export default function RootLayout() {
             <Drawer.Screen name="wishlist"       options={{ title: 'Wishlist' }} />
             <Drawer.Screen name="history"        options={{ title: 'History' }} />
             <Drawer.Screen name="profile"        options={{ title: 'Profile' }} />
-            <Drawer.Screen name="my-garden" options={{ title: 'My Garden' }} />
+            <Drawer.Screen name="plant-chat" options={{ title: 'Plant AI Chat' }} />
             <Drawer.Screen name="cart"           options={{ drawerItemStyle: { display: 'none' } }} />
             <Drawer.Screen name="history-detail" options={{ drawerItemStyle: { display: 'none' } }} /
             >
