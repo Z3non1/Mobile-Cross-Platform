@@ -256,7 +256,6 @@ const styles = StyleSheet.create({
   backBtn: { paddingVertical: 4 },
   backBtnText: { fontSize: 14, fontWeight: '700' },
 
-  // Image Card
   imageCard: {
     borderRadius: 20, borderWidth: 1,
     overflow: 'hidden', position: 'relative',

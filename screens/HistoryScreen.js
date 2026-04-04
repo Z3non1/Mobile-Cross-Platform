@@ -179,7 +179,6 @@ export default function HistoryScreen() {
 const styles = StyleSheet.create({
   screen: { flex: 1 },
 
-  // Filter Bar
   filterBar: {
     flexDirection: 'row',
     paddingHorizontal: 16, paddingVertical: 12,
@@ -199,7 +198,6 @@ const styles = StyleSheet.create({
   resultsInfo: { paddingHorizontal: 20, paddingVertical: 8 },
   resultsText: { fontSize: 12 },
 
-  // Transaction Card
   listContent: { padding: 16, gap: 12, paddingBottom: 32 },
   txCard: { borderRadius: 16, borderWidth: 1, padding: 16, gap: 8 },
   txHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
@@ -218,7 +216,6 @@ const styles = StyleSheet.create({
   detailBtn: { paddingVertical: 10, borderRadius: 10, alignItems: 'center', marginTop: 4 },
   detailBtnText: { color: '#FFFFFF', fontSize: 13, fontWeight: '800' },
 
-  // Empty State
   emptyState: {
     flex: 1, justifyContent: 'center', alignItems: 'center',
     gap: 12, paddingHorizontal: 40,
@@ -227,7 +224,6 @@ const styles = StyleSheet.create({
   emptyTitle: { fontSize: 20, fontWeight: '800' },
   emptySubtitle: { fontSize: 14, textAlign: 'center' },
 
-  // Sort Modal
   modalOverlay: { flex: 1, backgroundColor: 'rgba(0,0,0,0.5)', justifyContent: 'flex-end' },
   sortSheet: { borderTopLeftRadius: 24, borderTopRightRadius: 24, padding: 24, gap: 10 },
   sortSheetTitle: { fontSize: 17, fontWeight: '800', marginBottom: 8 },

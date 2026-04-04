@@ -9,8 +9,6 @@ export default function HistoryDetailScreen() {
   const { colors } = useApp();
   const router = useRouter();
   const params = useLocalSearchParams();
-
-  // Parse transaction dari params yang dikirim sebagai JSON string
   const transaction = params.transaction ? JSON.parse(params.transaction) : null;
 
   if (!transaction) {
@@ -146,11 +144,9 @@ const styles = StyleSheet.create({
   screen: { flex: 1 },
   container: { padding: 16, paddingBottom: 40, gap: 12 },
 
-  // Back Button
   backBtn: { paddingVertical: 4, marginBottom: 4 },
   backBtnText: { fontSize: 14, fontWeight: '700' },
 
-  // Transaction Header
   txHeader: { borderRadius: 16, borderWidth: 1, padding: 16, gap: 12 },
   txIdRow: { flexDirection: 'row', alignItems: 'center', gap: 12 },
   txIcon: { fontSize: 32 },
@@ -166,7 +162,6 @@ const styles = StyleSheet.create({
 
   sectionTitle: { fontSize: 15, fontWeight: '800', marginTop: 8 },
 
-  // Products Card
   productsCard: { borderRadius: 16, borderWidth: 1, overflow: 'hidden' },
   productRow: { flexDirection: 'row', alignItems: 'center', padding: 14, gap: 12 },
   productImage: { width: 60, height: 60, borderRadius: 10, backgroundColor: '#C8E6C9' },
@@ -186,7 +181,6 @@ const styles = StyleSheet.create({
   totalLabel: { fontSize: 16, fontWeight: '800' },
   totalValue: { fontSize: 22, fontWeight: '900' },
 
-  // Footer Note
   footerNote: {
     flexDirection: 'row', borderRadius: 16,
     padding: 16, gap: 12, alignItems: 'flex-start', marginTop: 8,
@@ -194,7 +188,6 @@ const styles = StyleSheet.create({
   footerEmoji: { fontSize: 24 },
   footerText: { flex: 1, fontSize: 13, lineHeight: 19 },
 
-  // Fallback Empty State
   emptyState: { flex: 1, justifyContent: 'center', alignItems: 'center', gap: 16 },
   emptyEmoji: { fontSize: 48 },
   emptyTitle: { fontSize: 18, fontWeight: '700' },

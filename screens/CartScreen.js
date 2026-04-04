@@ -166,7 +166,6 @@ export default function CartScreen() {
 const styles = StyleSheet.create({
   screen: { flex: 1 },
 
-  // Cart Item
   item: {
     flexDirection: 'row',
     borderRadius: 16,
@@ -187,7 +186,6 @@ const styles = StyleSheet.create({
   qtyBtnText: { fontSize: 18, fontWeight: '700', lineHeight: 22 },
   qtyValue: { fontSize: 16, fontWeight: '800', minWidth: 24, textAlign: 'center' },
 
-  // Summary
   summary: { marginTop: 8, borderRadius: 20, borderWidth: 1, padding: 20, gap: 8 },
   summaryTitle: { fontSize: 16, fontWeight: '800', marginBottom: 4 },
   summaryRow: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center' },
@@ -199,7 +197,6 @@ const styles = StyleSheet.create({
   checkoutBtn: { marginTop: 12, paddingVertical: 14, borderRadius: 14, alignItems: 'center' },
   checkoutBtnText: { color: '#FFFFFF', fontSize: 16, fontWeight: '800' },
 
-  // Empty State
   emptyState: { flex: 1, justifyContent: 'center', alignItems: 'center', gap: 12, paddingHorizontal: 40 },
   emptyEmoji: { fontSize: 64 },
   emptyTitle: { fontSize: 20, fontWeight: '800' },
@@ -207,7 +204,6 @@ const styles = StyleSheet.create({
   shopBtn: { paddingHorizontal: 28, paddingVertical: 14, borderRadius: 30, marginTop: 8 },
   shopBtnText: { color: '#FFFFFF', fontSize: 15, fontWeight: '800' },
 
-  // Modal
   modalOverlay: {
     flex: 1,
     backgroundColor: 'rgba(0,0,0,0.6)',

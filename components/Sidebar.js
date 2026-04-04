@@ -7,6 +7,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 const NAV_ITEMS = [
   { name: 'Home',     icon: '🏡', route: '/'         },
+  { name: 'My Garden', icon: '🪴', route: '/my-garden' },
   { name: 'Wishlist', icon: '💚', route: '/wishlist'  },
   { name: 'History',  icon: '📜', route: '/history'   },
   { name: 'Profile',  icon: '🌸', route: '/profile'   },
